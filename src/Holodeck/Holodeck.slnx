@@ -14,6 +14,6 @@
   <Project Path="Holodeck.Application/Holodeck.Application.csproj" />
   <Project Path="Holodeck.Contracts/Holodeck.Contracts.csproj" Id="389009fd-f5b3-43ae-b534-6ccb377daaa8" />
   <Project Path="Holodeck.Domain/Holodeck.Domain.csproj" Id="25c808b1-c92f-4744-b177-d312f66a04a3" />
-  <Project Path="Holodeck.Persistence/Holodeck.Persistence.csproj" />
+  <Project Path="Holodeck.Persistence.Sql/Holodeck.Persistence.Sql.csproj" />
   <Project Path="Holodeck.Ui.Blazor/Holodeck.Ui.Blazor.csproj" />
 </Solution>

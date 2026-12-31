@@ -12,7 +12,7 @@
 
   <ItemGroup>
     <ProjectReference Include="..\Holodeck.Application\Holodeck.Application.csproj" />
-    <ProjectReference Include="..\Holodeck.Persistence\Holodeck.Persistence.csproj" />
+    <ProjectReference Include="..\Holodeck.Persistence.Sql\Holodeck.Persistence.Sql.csproj" />
   </ItemGroup>
 
 </Project>

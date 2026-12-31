@@ -1,6 +1,6 @@
 using Microsoft.Extensions.DependencyInjection;
 
-namespace Holodeck.Persistence.DependencyInjection;
+namespace Holodeck.Persistence.Sql.DependencyInjection;
 
 public static class Registrations
 {

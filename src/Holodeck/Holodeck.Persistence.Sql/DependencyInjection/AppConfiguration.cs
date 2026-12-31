@@ -1,4 +1,4 @@
-namespace Holodeck.Persistence.DependencyInjection;
+namespace Holodeck.Persistence.Sql.DependencyInjection;
 
 public class AppConfiguration
 {

@@ -1,5 +1,5 @@
 using Holodeck.Application.DependencyInjection;
-using Holodeck.Persistence.DependencyInjection;
+using Holodeck.Persistence.Sql.DependencyInjection;
 
 namespace Holodeck.Api.DependencyInjection;
 
