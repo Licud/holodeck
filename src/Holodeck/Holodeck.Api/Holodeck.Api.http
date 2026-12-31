@@ -1,0 +1,6 @@
+@Holodeck.Api_HostAddress = http://localhost:5283
+
+GET {{Holodeck.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

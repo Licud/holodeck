@@ -1,0 +1,19 @@
+<Solution>
+  <Folder Name="/docs/">
+    <File Path="CLAUDE.md" />
+  </Folder>
+  <Folder Name="/docs/plans/">
+    <File Path="plans/README.md" />
+  </Folder>
+  <Folder Name="/docs/rules/">
+    <File Path="rules/architecture.md" />
+    <File Path="rules/ui.md" />
+    <File Path="rules/workflow.md" />
+  </Folder>
+  <Project Path="Holodeck.Api/Holodeck.Api.csproj" Id="72687e9f-12c5-4517-bc3d-1a74eac65262" />
+  <Project Path="Holodeck.Application/Holodeck.Application.csproj" />
+  <Project Path="Holodeck.Contracts/Holodeck.Contracts.csproj" Id="389009fd-f5b3-43ae-b534-6ccb377daaa8" />
+  <Project Path="Holodeck.Domain/Holodeck.Domain.csproj" Id="25c808b1-c92f-4744-b177-d312f66a04a3" />
+  <Project Path="Holodeck.Persistence/Holodeck.Persistence.csproj" />
+  <Project Path="Holodeck.Ui.Blazor/Holodeck.Ui.Blazor.csproj" />
+</Solution>
