@@ -1,5 +1,41 @@
+:root {
+    --holo-accent: #4de3ff;
+    --holo-line: rgba(77, 227, 255, 0.14);
+    --holo-grid: rgba(77, 227, 255, 0.35);
+    --holo-glow: rgba(77, 227, 255, 0.22);
+}
+
+[data-bs-theme=dark] {
+    --bs-body-bg: #07090d;
+    --bs-body-bg-rgb: 7, 9, 13;
+}
+
 html, body {
-    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    left: -50%;
+    right: -50%;
+    bottom: 0;
+    height: 100vh;
+    z-index: -1;
+    pointer-events: none;
+    background-image:
+        linear-gradient(var(--holo-grid) 2px, transparent 2px),
+        linear-gradient(90deg, var(--holo-grid) 2px, transparent 2px);
+    background-size: 5rem 5rem;
+    background-position: center bottom;
+    transform: perspective(60rem) rotateX(60deg);
+    transform-origin: bottom;
+    mask-image: linear-gradient(to bottom, transparent, black);
+}
+
+h1 {
+    font-weight: 300;
+    letter-spacing: 0.04em;
 }
 
 h1:focus {
@@ -7,17 +43,23 @@ h1:focus {
 }
 
 a, .btn-link {
-    color: #6cb6ff;
+    color: var(--holo-accent);
 }
 
 .btn-primary {
-    color: #fff;
-    background-color: #1b6ec2;
-    border-color: #1861ac;
+    --bs-btn-color: #07090d;
+    --bs-btn-bg: var(--holo-accent);
+    --bs-btn-border-color: var(--holo-accent);
+    --bs-btn-hover-color: #07090d;
+    --bs-btn-hover-bg: #86ecff;
+    --bs-btn-hover-border-color: #86ecff;
+    --bs-btn-active-color: #07090d;
+    --bs-btn-active-bg: #2fc4e0;
+    --bs-btn-active-border-color: #2fc4e0;
 }
 
 .btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
-  box-shadow: 0 0 0 0.1rem var(--bs-body-bg), 0 0 0 0.25rem #258cfb;
+  box-shadow: 0 0 0 0.1rem var(--bs-body-bg), 0 0 0 0.25rem var(--holo-accent);
 }
 
 .content {
@@ -84,7 +126,7 @@ a, .btn-link {
     }
 
         .loading-progress circle:last-child {
-            stroke: #1b6ec2;
+            stroke: var(--holo-accent);
             stroke-dasharray: calc(3.141 * var(--blazor-load-percentage, 0%) * 0.8), 500%;
             transition: stroke-dasharray 0.05s ease-in-out;
         }
