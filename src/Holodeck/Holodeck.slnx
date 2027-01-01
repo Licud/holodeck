@@ -1,6 +1,6 @@
 <Solution>
   <Folder Name="/docs/">
-    <File Path="CLAUDE.md" />
+    <File Path="../../CLAUDE.md" />
   </Folder>
   <Folder Name="/docs/plans/">
     <File Path="plans/README.md" />

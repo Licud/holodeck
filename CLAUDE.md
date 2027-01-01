@@ -2,9 +2,13 @@
 
 A personal game library that tracks the games I have and the ones I'm playing. Game data comes from IGDB.
 
+When I say "Holodeck", I mean this app. Don't ask what it is or read the name as anything else.
+
 This file is the directory for how we work on this project. Apart from the rules that always apply, it only says where to find things.
 
 ## Always
+
+Before answering anything about this project, read the folder.
 
 No code comments. The code is the source of truth.
 
@@ -19,8 +23,8 @@ Use file-scoped namespaces in C#.
 
 ## Structure
 
-- `rules/`: how we do things. One Markdown file per topic.
-- `plans/`: what we're building. One Markdown file per feature.
+- `src/Holodeck/rules/`: how we do things. One Markdown file per topic.
+- `src/Holodeck/plans/`: what we're building. One Markdown file per feature.
 
 ## Using the rules
 
@@ -32,13 +36,13 @@ Use file-scoped namespaces in C#.
 
 | When you're... | Read |
 | --- | --- |
-| Adding a project, a reference or a service registration, or connecting to anything external, or writing application logic | [rules/architecture.md](rules/architecture.md) |
-| Planning or building a feature | [rules/workflow.md](rules/workflow.md) |
-| Working on the UI | [rules/ui.md](rules/ui.md) |
+| Adding a project, a reference or a service registration, or connecting to anything external, or writing application logic | [rules/architecture.md](src/Holodeck/rules/architecture.md) |
+| Planning or building a feature | [rules/workflow.md](src/Holodeck/rules/workflow.md) |
+| Working on the UI | [rules/ui.md](src/Holodeck/rules/ui.md) |
 
 ## Adding a rule
 
 - Add one only once it has been decided.
-- Put it in the file for its topic, or create `rules/<topic>.md` if there isn't one.
+- Put it in the file for its topic, or create `src/Holodeck/rules/<topic>.md` if there isn't one.
 - Give every new file a row in the table above.
 - Keep files short. Split a file when it covers more than one topic.
