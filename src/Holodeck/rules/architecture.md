@@ -19,6 +19,6 @@ The solution follows clean architecture.
 
 ## Boundaries
 
-DTOs belong to layer boundaries. When the application layer does real work with incoming data, it maps the DTO into an internal type first, so logic never depends on a boundary shape. Data that is only passed through, with no processing, needs no intermediate type.
+DTOs belong to layer boundaries. Map an incoming DTO to an internal type only when business logic works with it, such as business rules or calculations. Trimming, validating or assigning an ID doesn't count: build the outgoing DTO directly.
 
 Database entities are internal to the persistence project and never leave it. Only DTOs go in and out, and the application layer does not care how data is stored.

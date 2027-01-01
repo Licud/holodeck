@@ -7,6 +7,6 @@ var builder = WebAssemblyHostBuilder.CreateDefault(args);
 builder.RootComponents.Add<App>("#app");
 builder.RootComponents.Add<HeadOutlet>("head::after");
 
-builder.Services.AddHolodeckUi(builder.HostEnvironment.BaseAddress);
+builder.Services.AddHolodeckUi(builder.Configuration, builder.HostEnvironment.BaseAddress);
 
 await builder.Build().RunAsync();

@@ -2,13 +2,9 @@
 
 A personal game library that tracks the games I have and the ones I'm playing. Game data comes from IGDB.
 
-When I say "Holodeck", I mean this app. Don't ask what it is or read the name as anything else.
-
 This file is the directory for how we work on this project. Apart from the rules that always apply, it only says where to find things.
 
 ## Always
-
-Before answering anything about this project, read the folder.
 
 No code comments. The code is the source of truth.
 
